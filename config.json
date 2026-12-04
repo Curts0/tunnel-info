@@ -1,0 +1,1 @@
+{"code": "willow-wolf-field", "note": "Code word for POST /triage/public-note. This is a spam filter, not a password — it is public by design. Fetch it fresh via the GitHub API, like tunnel.json.", "updated_at": "2026-12-04T16:36:00Z"}
